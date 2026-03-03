@@ -16,6 +16,8 @@ We have done our evaluation on the original Italian dataset, as well as in two n
 
 # Scripts
 
+The evaluation is done in a 3-example few-shot setting specified by Harness. All [code](https://github.com/hitz-zentroa/BasPhyCo/tree/main/evaluation_scripts) is provided in this repository.
+
 
 
 # Citation 
